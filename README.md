@@ -117,6 +117,8 @@ Los STL están en las **Releases** del repositorio. Las guías para imprimir y a
 - [`3d/craneo/LEEME.md`](3d/craneo/LEEME.md): el cráneo, la cuna de la ESP32, el retén de la pantalla y el pie de escritorio.
 - [`3d/brazo_mechanicus/LEEME_BRAZO_MECHANICUS.md`](3d/brazo_mechanicus/LEEME_BRAZO_MECHANICUS.md): el brazo articulado. Se sujeta con una prensa al escritorio y tiene un alcance de unos 40 cm. Todo es impreso, también los bulones.
 
+  Archivos reeditados por Claude, ya que si se lo pedia sin un ejemplo parecia la calavera de MediEvil
+
 ## Estructura
 
 ```
