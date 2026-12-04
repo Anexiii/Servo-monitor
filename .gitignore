@@ -1,0 +1,5 @@
+servocraneo.log
+__pycache__/
+*.pyc
+build/
+.vscode/
